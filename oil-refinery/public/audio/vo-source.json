@@ -1,0 +1,4 @@
+{
+  "provider": "macos-say-preview",
+  "note": "Temporary offline preview VO. Set GEMINI_API_KEY in oil-refinery/.env and run `npm run generate:vo` to replace with Gemini 3.8 Flash TTS."
+}

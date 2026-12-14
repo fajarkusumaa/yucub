@@ -1,0 +1,47 @@
+{
+  "name": "underwater-tunnel",
+  "version": "1.0.0",
+  "description": "Engineering Story: How to Build an Underwater Tunnel (9:16 3D Pixel Cutaway)",
+  "repository": {},
+  "license": "UNLICENSED",
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  },
+  "private": true,
+  "dependencies": {
+    "@google/genai": "^3.9.0",
+    "@react-three/fiber": "^9.8.2",
+    "@remotion/cli": "4.0.549",
+    "@remotion/google-fonts": "4.0.549",
+    "@remotion/media": "4.0.549",
+    "@remotion/three": "4.0.549",
+    "@types/three": "^0.187.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.549",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config-flat": "4.0.549",
+    "@types/react": "19.3.0",
+    "@types/web": "0.0.166",
+    "eslint": "10.15.0",
+    "prettier": "3.8.1",
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion bundle",
+    "upgrade": "remotion upgrade",
+    "lint": "eslint src && tsc",
+    "render:video": "remotion render UnderwaterTunnel out/underwater-tunnel.mp4",
+    "render:cover": "remotion still UnderwaterTunnelCover out/cover.png",
+    "qa:frames": "remotion render UnderwaterTunnel /Users/phicosdev/.gemini/antigravity/brain/72ce9f2b-89dc-43e7-887a-2eec8bb69b47/scratch/tunnel-frames-v2 --frames=295,585,655,735 --image-format=png --is-production=false"
+  },
+  "allowScripts": {
+    "esbuild": false
+  },
+  "browserslist": [
+    "last 2 Chrome versions"
+  ]
+}
