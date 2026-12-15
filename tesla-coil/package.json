@@ -1,0 +1,33 @@
+{
+  "name": "tesla-coil",
+  "version": "1.0.0",
+  "description": "What If Tesla's Coil Worked Today? (9:16 3D Three.js Pixel Cutaway 6-Step Drama)",
+  "license": "UNLICENSED",
+  "private": true,
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^9.8.2",
+    "@remotion/cli": "4.0.549",
+    "@remotion/google-fonts": "4.0.549",
+    "@remotion/three": "4.0.549",
+    "@types/three": "^0.187.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.549",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion bundle",
+    "typecheck": "tsc --noEmit",
+    "render:3d": "remotion render TeslaCoil3D out/tesla-coil-3d.mp4",
+    "render:animatic": "remotion render TeslaCoilAnimatic out/tesla-coil-animatic.mp4",
+    "render:sheet": "remotion still StoryboardAll9 out/storyboard-all-9.png"
+  }
+}
